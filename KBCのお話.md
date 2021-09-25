@@ -9,7 +9,7 @@
   <details><summary>
   私のシステムでは...
   </summary><div>
-  `		8042 keyboard services are supported (int 9h)` と通知されました. 8042が利用されてる^^
+  `8042 keyboard services are supported (int 9h)` と通知されました. 8042が利用されてる^^
   </div></details>
 
 
