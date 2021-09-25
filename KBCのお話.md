@@ -4,9 +4,8 @@
   - キーボードはパソコンの利用に当たり必須アイテムとなるものです、そこでキーボードの状態やデータを正しく制御する必要があります.  そしてパソコンにはキーボード間の通信を専門に扱うICが内蔵されていてそのICをKBC(キーボードコントローラ)といいます.またKBCには8042またはその互換品が使用されます.
 
 ## KBCの実験
-* 自分のシステムではどんなKBCが利用されているか調べてみました. Debian系のOSで次のコマンドを実行します.
-  - 
-`sudo dmidecode -t bios -q | grep keyboard`bash
+* 自分のシステムではどんなKBCが利用されているか調べてみました. Debian系のOSで次のコマンドを実行します.  
+  `sudo dmidecode -t bios -q | grep keyboard`bash
   <details><summary>私のシステムでは...</summary><div>
 
   ```
