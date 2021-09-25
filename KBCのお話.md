@@ -7,5 +7,5 @@
 * 自分のシステムではどんなKBCが利用されているか調べてみました. Debian系のOSで次のコマンドを実行します.
   - `sudo dmidecode -t bios -q | grep keyboard`
 <br>
-<details><summary>
+  <details><summary>
 おりたたみ
