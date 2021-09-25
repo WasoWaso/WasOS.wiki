@@ -5,10 +5,10 @@
 
 ## KBCの実験
 * 自分のシステムではどんなKBCが利用されているか調べてみました. Debian系のOSで次のコマンドを実行します.
-  - `sudo dmidecode -t bios -q | grep keyboard`  
+  - `sudo dmidecode -t bios -q | grep keyboard`bash
   <details><summary>私のシステムでは...</summary><div>
 
-  ```bash
+  ```
   8042 keyboard services are supported (int 9h)` と通知されました. 8042が利用されてる^^
   ```
   </div></details>
