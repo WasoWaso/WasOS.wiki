@@ -8,7 +8,7 @@
   - `sudo dmidecode -t bios -q | grep keyboard`  
   <details><summary>
   私のシステムでは...
-  <summary><div>
+  </summary><div>
   `		8042 keyboard services are supported (int 9h)` と通知されました. 8042が利用されてる^^
   </div></details>
 
