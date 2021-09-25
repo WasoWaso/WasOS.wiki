@@ -5,7 +5,7 @@
 
 ## KBCの実験
 * 自分のシステムではどんなKBCが利用されているか調べてみました. Debian系のOSで次のコマンドを実行します.  
-  ```bash
+  ```console
   sudo dmidecode -t bios -q | grep keyboard
   ```
   <details><summary>私のシステムでは...</summary><div>
